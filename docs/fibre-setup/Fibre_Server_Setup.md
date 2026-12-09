@@ -1,5 +1,7 @@
 # Celestia Fibre Server Setup (mocha-5)
 
+> **Reference.** Written on 24 Sept 2026, before Fibre was started on `mocha-5`. For the design with a separate Fibre host and mTLS, see the [mainnet setup](./Fibre_Mainnet_Setup.md).
+
 ## Overview
 
 [Fibre](https://github.com/celestiaorg/celestia-app/blob/main/fibre/cmd/README.md) is Celestia's validator-operated blob-publishing protocol introduced in the v10 network upgrade (CIP-51 / CIP-52). It runs as a standalone server that sits alongside a validator: clients upload and download blob data through it, while the validator's consensus key co-signs payment promises for uploads. Clients discover Fibre servers on-chain through the `x/valaddr` registry, and a validator's storage/bandwidth budget is derived from its bonded stake.

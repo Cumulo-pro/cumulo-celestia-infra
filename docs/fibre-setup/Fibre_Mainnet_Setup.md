@@ -1,5 +1,7 @@
 # Celestia Fibre Server Setup (Mainnet Beta)
 
+> **Reference.** Written on 18 Oct 2026, before mainnet activation. Fibre has been live on mainnet since 2026-10-20; the outcome of activation day has not been added to this guide yet. Live monitoring: [Fibre API](../fibre_api/README.md).
+
 ## Overview
 
 This document records how Cumulo prepared Fibre for its **Mainnet Beta** (`celestia`) validator ahead of the v10 activation (block `15116658`). It builds on our [mocha-5 setup](./Fibre_Server_Setup.md), with one major difference: on mainnet the **Fibre server runs on a different host from the validator**, and the two are connected by a signing link protected with **mutual TLS (mTLS)**.

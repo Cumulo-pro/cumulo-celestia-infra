@@ -1,5 +1,7 @@
 # Fibre Network Monitor API · Usage Guide
 
+> **Current.** Reflects the live API (v1). Outputs are real responses captured on the date shown in the guide.
+
 [![Fibre status mainnet](https://fibre-api.cumulo.com.es/v1/celestia/badge/celestiavalcons12prlnu0qe7lyhj69h04q6xh8pwpyxsfdtj9wel.svg)](https://cumulo.pro/services/celestia/fibre.php)
 [![Fibre status](https://fibre-api.cumulo.com.es/v1/mocha-5/badge/celestiavalcons14s4fvynqhq8u3rwmnef0r22hut6avrtylz0pfx.svg)](https://cumulo.pro/services/celestia_mocha/fibre-api)
 [![Fibre uptime 30d](https://fibre-api.cumulo.com.es/v1/mocha-5/badge/celestiavalcons14s4fvynqhq8u3rwmnef0r22hut6avrtylz0pfx.svg?metric=uptime&period=d30)](https://cumulo.pro/services/celestia_mocha/fibre-api)

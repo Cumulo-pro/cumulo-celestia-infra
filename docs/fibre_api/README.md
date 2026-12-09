@@ -1,5 +1,7 @@
 # Fibre Network Monitor API
 
+> **Current.** Public API, live on Celestia mainnet and `mocha-5`.
+
 [![Fibre status mainnet](https://fibre-api.cumulo.com.es/v1/celestia/badge/celestiavalcons12prlnu0qe7lyhj69h04q6xh8pwpyxsfdtj9wel.svg)](https://cumulo.pro/services/celestia/fibre.php)
 [![Fibre uptime 30d mainnet](https://fibre-api.cumulo.com.es/v1/celestia/badge/celestiavalcons12prlnu0qe7lyhj69h04q6xh8pwpyxsfdtj9wel.svg?metric=uptime&period=d30)](https://cumulo.pro/services/celestia/fibre.php)
 [![network ready 2/3 mainnet](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Ffibre-api.cumulo.com.es%2Fv1%2Fcelestia%2Fsummary&query=%24.readiness.ready_meets_threshold&label=mainnet%20ready%202%2F3&color=informational&style=flat&cacheSeconds=600)](https://cumulo.pro/services/celestia/fibre.php)
