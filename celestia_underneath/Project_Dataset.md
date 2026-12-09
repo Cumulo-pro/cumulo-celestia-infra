@@ -1,4 +1,6 @@
-# Celestia Underneath — Project Dataset
+# Celestia Underneath: Project Dataset
+
+> **Reference.** Describes the catalogue format behind [Celestia Underneath](https://cumulo.pro/celestia/underneath). Where key names differ from [`data/schema.json`](./data/schema.json), the schema is the reference. The catalogue itself is not in this repository.
 
 > A machine‑readable catalogue of all the projects building **on, with or under** Celestia’s modular data‑availability layer.
 > It is the single source of truth consumed by the public dashboard, the OpenAPI endpoint and community scripts.
@@ -34,8 +36,8 @@
 ]
 ```
 
-*Each object must follow the [JSON Schema](https://github.com/Cumulo-pro/CelestiaTools/blob/main/celestia_underneath/data/schema.json) in `data/schema.json`.  
-Empty strings are **forbidden**—omit the key instead.*
+*Each object must follow the [JSON Schema](https://github.com/Cumulo-pro/cumulo-celestia-infra/blob/main/celestia_underneath/data/schema.json) in `data/schema.json`.  
+Empty strings are **forbidden**: omit the key instead.*
 
 ---
 
