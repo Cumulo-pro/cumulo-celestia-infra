@@ -1,5 +1,7 @@
 # bot.fun: Technical Evaluation Report
 
+> **Reference.** Closed beta tested on 7 to 9 July 2026. Findings reflect that version only.
+
 **Prepared by:** Cumulo (Celestia validator & ecosystem participant)  
 **Test date:** July 7–9, 2026  
 **Test account:** @Cumulo_pro (X login)  
