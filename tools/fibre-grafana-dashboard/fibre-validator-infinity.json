@@ -150,7 +150,7 @@
    },
    "options": {
     "mode": "html",
-    "content": "<div style=\"border-left:4px solid #FFA500;padding:10px 16px;background:rgba(123,43,249,0.08);border-radius:4px;font-size:14px;line-height:1.65;color:#e5e7eb\"><b style=\"color:#ffffff\">Your Fibre server, as the Cumulo Fibre Network Monitor sees it</b>: checked every minute from four regions (US, EU, CA, AS). Pick the network and paste your validator&#39;s <b>valcons</b> at the top. Every panel reads the free public <a href=\"https://cumulo.pro/services/celestia_mocha/fibre-api\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"color:#FFA500\">Fibre API</a> (no key, about 12 requests per refresh). Full profile and history on <a href=\"https://cumulo.pro/services/celestia/fibre\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"color:#FFA500\">cumulo.pro</a>.</div>",
+    "content": "<div style=\"border-left:4px solid #FFA500;padding:10px 16px;background:rgba(123,43,249,0.08);border-radius:4px;font-size:14px;line-height:1.65;color:#e5e7eb\"><b style=\"color:#ffffff\">Your Fibre server, as the Cumulo Fibre Network Monitor sees it</b>: checked every minute from three regions (US, EU, AS). Pick the network and paste your validator&#39;s <b>valcons</b> at the top. Every panel reads the free public <a href=\"https://cumulo.pro/services/celestia_mocha/fibre-api\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"color:#FFA500\">Fibre API</a> (no key, about 12 requests per refresh). Full profile and history on <a href=\"https://cumulo.pro/services/celestia/fibre\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"color:#FFA500\">cumulo.pro</a>.</div>",
     "code": {
      "language": "plaintext",
      "showLineNumbers": false,
@@ -504,7 +504,7 @@
    "id": 3,
    "type": "table",
    "title": "Each probe region",
-   "description": "Whether each of the four probe regions reaches your server now, and its round trip from there.",
+   "description": "Whether each probe region reaches your server now, and its round trip from there.",
    "gridPos": {
     "x": 0,
     "y": 7,

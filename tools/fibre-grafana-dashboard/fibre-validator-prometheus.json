@@ -146,7 +146,7 @@
    },
    "options": {
     "mode": "html",
-    "content": "<div style=\"border-left:4px solid #FFA500;padding:10px 16px;background:rgba(123,43,249,0.08);border-radius:4px;font-size:14px;line-height:1.65;color:#e5e7eb\"><b style=\"color:#ffffff\">Your Fibre server, as the Cumulo Fibre Network Monitor sees it</b>: checked every minute from four regions (US, EU, CA, AS), scraped by your Prometheus from the free public <a href=\"https://cumulo.pro/services/celestia_mocha/fibre-api\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"color:#FFA500\">Fibre API</a>. Pick the network and your validator at the top. Full profile and history on <a href=\"https://cumulo.pro/services/celestia/fibre\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"color:#FFA500\">cumulo.pro</a>.</div>",
+    "content": "<div style=\"border-left:4px solid #FFA500;padding:10px 16px;background:rgba(123,43,249,0.08);border-radius:4px;font-size:14px;line-height:1.65;color:#e5e7eb\"><b style=\"color:#ffffff\">Your Fibre server, as the Cumulo Fibre Network Monitor sees it</b>: checked every minute from three regions (US, EU, AS), scraped by your Prometheus from the free public <a href=\"https://cumulo.pro/services/celestia_mocha/fibre-api\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"color:#FFA500\">Fibre API</a>. Pick the network and your validator at the top. Full profile and history on <a href=\"https://cumulo.pro/services/celestia/fibre\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"color:#FFA500\">cumulo.pro</a>.</div>",
     "code": {
      "language": "plaintext",
      "showLineNumbers": false,
@@ -159,7 +159,7 @@
    "id": 2,
    "type": "stat",
    "title": "Status",
-   "description": "Ready when the majority of probe regions reach your server and verify its identity (fibre_validator_ready), how many of the 4 regions reach it, uptime 24h / 7d / 30d (share of one-minute checks ready), typical round trip, days until the identity certificate expires and active warnings (their text is on the status endpoint).",
+   "description": "Ready when the majority of probe regions reach your server and verify its identity (fibre_validator_ready), how many of the probe regions reach it, uptime 24h / 7d / 30d (share of one-minute checks ready), typical round trip, days until the identity certificate expires and active warnings (their text is on the status endpoint).",
    "gridPos": {
     "x": 0,
     "y": 3,

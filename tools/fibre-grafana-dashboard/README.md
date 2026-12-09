@@ -1,7 +1,7 @@
 # Celestia Fibre · My validator (Grafana dashboard)
 
 Your Celestia Fibre server as the [Cumulo Fibre Network Monitor](https://cumulo.pro/services/celestia/fibre) sees it,
-checked every minute from four regions (US, EU, CA, AS), in your own Grafana. The data comes from the free public
+checked every minute from three regions (US, EU, AS), in your own Grafana. The data comes from the free public
 [Fibre API](https://cumulo.pro/services/celestia/fibre-api): no API key, nothing to run on your side.
 
 Two versions of the same dashboard:
