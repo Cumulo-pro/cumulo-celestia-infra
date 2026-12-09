@@ -174,7 +174,7 @@ curl -s "$API/v1/$CHAIN/summary" | jq '.meta | {chain_id, network, height, versi
   "height": 1346160,
   "version": "1.21.0",
   "generated_at": "2026-10-03T13:42:23.698Z",
-  "live_regions": ["US", "EU", "CA", "AS"]
+  "live_regions": ["US", "EU", "AS"]
 }
 ```
 
@@ -197,7 +197,7 @@ Each element of `quorum_by_region` has these fields:
 
 | Field | Meaning |
 |---|---|
-| `region` | Probe region (`US`, `EU`, `CA`, `AS`). |
+| `region` | Probe region (`US`, `EU`, `AS`). |
 | `reached` | The ready stake seen from that region reaches 2/3. |
 | `quorum_rtt_ms` | Round trip to the slowest validator needed for 2/3. |
 | `validators_needed` | Fastest validators needed for 2/3 of the stake. |
