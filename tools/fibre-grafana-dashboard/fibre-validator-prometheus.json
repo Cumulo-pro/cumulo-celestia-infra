@@ -159,7 +159,7 @@
    "id": 2,
    "type": "stat",
    "title": "Status",
-   "description": "Ready when the majority of probe regions reach your server and verify its identity (fibre_validator_ready), how many of the probe regions reach it, uptime 24h / 7d / 30d (share of one-minute checks ready), typical round trip, days until the identity certificate expires and active warnings (their text is on the status endpoint).",
+   "description": "Ready when the majority of probe regions reach your server and verify its identity (fibre_validator_ready), how many of the 3 regions reach it, uptime 24h / 7d / 30d (share of one-minute checks ready), typical round trip, days until the identity certificate expires and active warnings (their text is on the status endpoint).",
    "gridPos": {
     "x": 0,
     "y": 3,

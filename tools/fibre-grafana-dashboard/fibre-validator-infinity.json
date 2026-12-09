@@ -504,7 +504,7 @@
    "id": 3,
    "type": "table",
    "title": "Each probe region",
-   "description": "Whether each probe region reaches your server now, and its round trip from there.",
+   "description": "Whether each of the three probe regions reaches your server now, and its round trip from there.",
    "gridPos": {
     "x": 0,
     "y": 7,
@@ -1189,7 +1189,7 @@
       "method": "GET",
       "data": ""
      },
-     "root_selector": "($d := function($a, $b) { ($type($a) = 'number' and $type($b) = 'number' and $b != 0) ? $a / $b }; $p := function($a, $b) { ($type($a) = 'number' and $type($b) = 'number' and $b > 0) ? 100 * $a / $b }; $r := (points.{\"t\": t, \"US\": rtt_by_region.US.p50_ms, \"EU\": rtt_by_region.EU.p50_ms, \"CA\": rtt_by_region.CA.p50_ms, \"AS\": rtt_by_region.AS.p50_ms}); $exists($r) ? $r : [])",
+     "root_selector": "($d := function($a, $b) { ($type($a) = 'number' and $type($b) = 'number' and $b != 0) ? $a / $b }; $p := function($a, $b) { ($type($a) = 'number' and $type($b) = 'number' and $b > 0) ? 100 * $a / $b }; $r := (points.{\"t\": t, \"US\": rtt_by_region.US.p50_ms, \"EU\": rtt_by_region.EU.p50_ms, \"AS\": rtt_by_region.AS.p50_ms}); $exists($r) ? $r : [])",
      "columns": [
       {
        "selector": "t",
@@ -1204,11 +1204,6 @@
       {
        "selector": "EU",
        "text": "EU",
-       "type": "number"
-      },
-      {
-       "selector": "CA",
-       "text": "CA",
        "type": "number"
       },
       {
@@ -1237,8 +1232,7 @@
        "Time": 0,
        "US": 1,
        "EU": 2,
-       "CA": 3,
-       "AS": 4
+       "AS": 3
       },
       "excludeByName": {},
       "renameByName": {}
