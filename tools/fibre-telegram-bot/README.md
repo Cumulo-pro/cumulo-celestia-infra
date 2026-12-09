@@ -1,5 +1,7 @@
 # fibre-telegram-bot
 
+> **Current.** Running as [@CumuloFibreBot](https://t.me/CumuloFibreBot).
+
 **@CumuloFibreBot** ([open in Telegram](https://t.me/CumuloFibreBot)) is a Telegram bot with
 on-demand status reports for [Celestia Fibre](https://docs.celestia.org/operate/consensus-validators/fibre/)
 on mainnet and Mocha testnet.
