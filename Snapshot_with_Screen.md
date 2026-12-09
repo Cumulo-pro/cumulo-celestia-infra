@@ -1,11 +1,13 @@
 # How to Download the Official Celestia Snapshot with Screen
 
+> **Historical: written in January 2025.** The method with `screen` still applies; for the current snapshot sources see the [official docs](https://docs.celestia.org/operate/maintenance/snapshots).
+
 ## Introduction
 Downloading the official Celestia snapshot can take several hours, especially on remote servers. This process often requires you to maintain an active connection to your remote server throughout the entire download, which can be inconvenient and prone to disconnection. 
 
 A recommended solution is to use `screen`, a terminal multiplexer that allows you to run long-lived processes in the background. This guide will walk you through the steps to download the official Celestia mainnet snapshot using `screen`.
 
-The official snapshot for the Celestia mainnet can be found here: [Celestia Mainnet Snapshot](https://docs.celestia.org/how-to-guides/consensus-node#option-3-quick-sync)
+The official snapshot for the Celestia mainnet can be found here: [Celestia Mainnet Snapshot](https://docs.celestia.org/operate/maintenance/snapshots)
 
 ## Steps to Download the Snapshot with Screen
 

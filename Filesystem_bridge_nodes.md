@@ -1,5 +1,7 @@
 # Configuring a ZFS Filesystem for Bridge Nodes
 
+> **Historical: written in January 2025.** Commands that touch disks are examples: adapt the device names to your host and keep a backup. For the current bridge node requirements see the [official docs](https://docs.celestia.org/operate/data-availability/bridge-node).
+
 ## Introduction
 
 During the setup of storage nodes, you might encounter filesystem warnings related to EXT4 directories, such as:
